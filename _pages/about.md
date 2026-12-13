@@ -7,7 +7,11 @@ redirect_from:
   - /about.html
 ---
 
-Hi! I'm **Jongyoon Choi (최종윤)**, a Master's student in the Department of AI Convergence Security at [Soongsil University](https://www.ssu.ac.kr/), Seoul, Korea. I am a member of the Data Mining Lab at Soongsil University, advised by Prof. Jinhong Jung.
+I'm **Jongyoon Choi (최종윤)**, an M.S. student in the Department of AI Convergence Security at [Soongsil University](https://www.ssu.ac.kr/), working in the Data Mining Lab under the supervision of Prof. Jinhong Jung.
+
+My research focuses on **recommender systems** and **graph machine learning**, with the broader goal of building personalized AI that learns what each user needs from their interactions and relationships.
+
+Before starting graduate school, I received my B.S. from the School of AI Software at Soongsil University, graduating first in the school, and gained industry experience as an intern at MakinaRocks.
 
 Research Interests
 ======
@@ -37,8 +41,8 @@ Experience
 
 Honors & Awards
 ======
-<div class="entry entry--item"><div class="entry__head"><span class="entry__title">· Valedictorian, School of AI Software, Soongsil University</span><span class="entry__date">2026</span></div></div>
-<div class="entry entry--item"><div class="entry__head"><span class="entry__title">· Encouragement Award, Self-Improving AI Competition @ ETRI</span><span class="entry__date">2024</span></div></div>
+<div class="entry entry--item"><div class="entry__head"><span class="entry__title">· Valedictorian, School of AI Software</span><span class="entry__date">2026</span></div><p class="entry__note">Soongsil University</p></div>
+<div class="entry entry--item"><div class="entry__head"><span class="entry__title">· Encouragement Award, Self-Improving AI Competition</span><span class="entry__date">2024</span></div><p class="entry__note">Hosted by ETRI (Electronics and Telecommunications Research Institute)</p></div>
 
 Service
 ======

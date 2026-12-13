@@ -48,8 +48,8 @@ Coming soon.
 
 Honors & Awards
 ======
-<div class="entry entry--item"><div class="entry__head"><span class="entry__title">· Valedictorian, School of AI Software, Soongsil University</span><span class="entry__date">2026</span></div></div>
-<div class="entry entry--item"><div class="entry__head"><span class="entry__title">· Encouragement Award, Self-Improving AI Competition @ ETRI</span><span class="entry__date">2024</span></div></div>
+<div class="entry entry--item"><div class="entry__head"><span class="entry__title">· Valedictorian, School of AI Software</span><span class="entry__date">2026</span></div><p class="entry__note">Soongsil University</p></div>
+<div class="entry entry--item"><div class="entry__head"><span class="entry__title">· Encouragement Award, Self-Improving AI Competition</span><span class="entry__date">2024</span></div><p class="entry__note">Hosted by ETRI (Electronics and Telecommunications Research Institute)</p></div>
 
 Service
 ======
