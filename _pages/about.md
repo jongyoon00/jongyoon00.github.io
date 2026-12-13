@@ -20,6 +20,7 @@ Education
 * **M.S. student**, Department of AI Convergence Security, Soongsil University (Sep. 2026 – Present)
   * Advisor: Prof. Jinhong Jung
 * **Bachelor's degree**, School of AI Software, Soongsil University (2020 – 2026)
+  * Graduated first in the School of AI Software (Valedictorian)
 
 Experience
 ======
@@ -27,6 +28,7 @@ Experience
 
 Honors & Awards
 ======
+* Valedictorian, School of AI Software, Soongsil University (2026)
 * Encouragement Award, Self-Improving AI Competition @ ETRI (2024)
 
 Service
