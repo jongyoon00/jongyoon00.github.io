@@ -1,0 +1,40 @@
+/* Entries with the date aligned to the right (Education, Experience, Honors, Service) */
+
+.entry {
+  margin: 0 0 1em;
+}
+
+.entry__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1em;
+}
+
+.entry__title {
+  font-weight: bold;
+}
+
+.entry--item {
+  margin-bottom: 0.5em;
+
+  .entry__title {
+    font-weight: normal;
+  }
+}
+
+.entry__date {
+  flex-shrink: 0;
+  white-space: nowrap;
+  font-size: 0.9em;
+  color: var(--global-text-color-light);
+}
+
+.entry__sub {
+  margin: 0.15em 0 0;
+}
+
+.entry-group {
+  margin: 0 0 0.8em;
+  font-weight: bold;
+}

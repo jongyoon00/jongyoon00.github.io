@@ -11,11 +11,17 @@ redirect_from:
 
 Education
 ======
-* **M.S. student**, Department of AI Convergence Security, Soongsil University (Sep. 2026 – Present)
-  * Data Mining Lab, Advisor: Prof. Jinhong Jung
-* **Bachelor's degree**, School of AI Software, Soongsil University (2020 – 2026)
-  * GPA: 4.20/4.5 (Major GPA: 4.29/4.5)
-  * Graduated first in the School of AI Software (Valedictorian)
+<div class="entry">
+  <div class="entry__head"><span class="entry__title">M.S. in AI Convergence Security</span><span class="entry__date">Sep. 2026 – Present</span></div>
+  <p class="entry__sub">Soongsil University</p>
+  <p class="entry__sub">Advisor: Prof. Jinhong Jung</p>
+</div>
+<div class="entry">
+  <div class="entry__head"><span class="entry__title">B.S. in AI Software</span><span class="entry__date">2020 – 2026</span></div>
+  <p class="entry__sub">Soongsil University</p>
+  <p class="entry__sub">GPA: 4.20/4.5 (Major GPA: 4.29/4.5)</p>
+  <p class="entry__sub">Graduated first in the School of AI Software (Valedictorian)</p>
+</div>
 
 Research Interests
 ======
@@ -25,7 +31,10 @@ Research Interests
 
 Experience
 ======
-* **Intern**, MakinaRocks (Oct. 2025 – Jan. 2026)
+<div class="entry">
+  <div class="entry__head"><span class="entry__title">Intern</span><span class="entry__date">Oct. 2025 – Jan. 2026</span></div>
+  <p class="entry__sub">MakinaRocks</p>
+</div>
 
 Publications
 ======
@@ -39,12 +48,12 @@ Coming soon.
 
 Honors & Awards
 ======
-* Valedictorian, School of AI Software, Soongsil University (2026)
-* Encouragement Award, Self-Improving AI Competition @ ETRI (2024)
+<div class="entry entry--item"><div class="entry__head"><span class="entry__title">· Valedictorian, School of AI Software, Soongsil University</span><span class="entry__date">2026</span></div></div>
+<div class="entry entry--item"><div class="entry__head"><span class="entry__title">· Encouragement Award, Self-Improving AI Competition @ ETRI</span><span class="entry__date">2024</span></div></div>
 
 Service
 ======
-**External Conference Reviewer**
-* CIKM 2026
-* WSDM 2027
-* WWW 2027
+<p class="entry-group">External Conference Reviewer</p>
+<div class="entry entry--item"><div class="entry__head"><span class="entry__title">· CIKM</span><span class="entry__date">2026</span></div></div>
+<div class="entry entry--item"><div class="entry__head"><span class="entry__title">· WSDM</span><span class="entry__date">2027</span></div></div>
+<div class="entry entry--item"><div class="entry__head"><span class="entry__title">· WWW</span><span class="entry__date">2027</span></div></div>
