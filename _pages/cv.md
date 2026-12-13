@@ -19,9 +19,9 @@ Education
 
 Research Interests
 ======
-* Recommendation Systems
-* Graph Neural Networks
-* Data Mining
+* Recommender Systems
+* Graph Machine Learning
+* Personalized AI
 
 Experience
 ======

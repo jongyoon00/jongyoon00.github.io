@@ -11,9 +11,9 @@ Hi! I'm **Jongyoon Choi (최종윤)**, a Master's student in the Department of A
 
 Research Interests
 ======
-* Recommendation Systems
-* Graph Neural Networks
-* Data Mining
+* Recommender Systems
+* Graph Machine Learning
+* Personalized AI
 
 Education
 ======
