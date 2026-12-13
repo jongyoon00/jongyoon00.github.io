@@ -27,13 +27,16 @@
   flex-shrink: 0;
   white-space: nowrap;
   font-size: 0.9em;
-  color: var(--global-text-color-light);
+  color: var(--global-text-color);
+  opacity: 0.75;
 }
 
+.page__content .entry__sub,
 .entry__sub {
   margin: 0.15em 0 0;
 }
 
+.page__content .entry-group,
 .entry-group {
   margin: 0 0 0.8em;
   font-weight: bold;
