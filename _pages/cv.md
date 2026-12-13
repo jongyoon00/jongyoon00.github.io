@@ -39,7 +39,9 @@ Honors & Awards
 ======
 * Encouragement Award, Self-Improving AI Competition @ ETRI (2024)
 
-Academic Service
+Service
 ======
-* External Conference Reviewer
-  * CIKM 2026, WSDM 2027, WWW 2027
+**External Conference Reviewer**
+* CIKM 2026
+* WSDM 2027
+* WWW 2027
