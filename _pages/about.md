@@ -7,11 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I'm **Jongyoon Choi (최종윤)**, an M.S. student in the Department of AI Convergence Security at [Soongsil University](https://www.ssu.ac.kr/), working in the Data Mining Lab under the supervision of Prof. Jinhong Jung.
-
-My research focuses on **recommender systems** and **graph machine learning**, with the broader goal of building personalized AI that learns what each user needs from their interactions and relationships.
-
-Before starting graduate school, I received my B.S. from the School of AI Software at Soongsil University, graduating first in the school, and gained industry experience as an intern at MakinaRocks.
+I'm Jongyoon Choi (최종윤), an M.S. student in the Department of AI Convergence Security at [Soongsil University](https://www.ssu.ac.kr/), working in the [Data Mining Lab](https://dmlab.ssu.ac.kr/) under the supervision of Prof. Jinhong Jung. My research focuses on recommender systems and graph machine learning.
 
 Research Interests
 ======
